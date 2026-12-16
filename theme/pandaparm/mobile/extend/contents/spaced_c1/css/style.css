@@ -1,0 +1,30 @@
+/*Content CSS*/
+
+.contents1 {width: 100%; margin: 0 auto;  position: relative; text-align: left; background: #fff; padding: 70px 15px;}
+
+.c1_head {position: relative ; width:100%; height:100%;}
+.c1_head h1 {font-family: 'Do Hyeon', sans-serif; font-size:58px; font-weight: 400; color:#feba03; line-height: 80px; text-align: center;}
+.c1_head h1 span {color:#0a346c;}
+.c1_head h1 img {max-width: 80%;}
+.c1_line {display: block; position: relative;width:240px; height:4px; background: #feba03; margin: 30px auto;}
+.c1_line > span {position: absolute; display: block; top:0; left:0; width:50%; height: 100%; background: #0a346c}
+
+.c1_con {width:100%; text-align: center;}
+.c1_con h2 {font-size: 18px; font-weight: 400; color:#000; line-height: 30px; font-family: 'NanumSquare', sans-serif; margin-bottom:24px; word-break: keep-all;}
+.c1_con p {font-size:14px; font-weight: 300; letter-spacing: -.5px; line-height: 26px; color:#666;}
+
+.c1_con > a { margin-top:25px; width:100%; height:52px; font-size:18px; font-weight: 400; font-family: 'NanumSquare', sans-serif; color:#feba03;   display: block; text-align: center; display: flex; flex-direction: row; align-items: center; justify-content: center;}
+.c1_con > a img {margin-left: 15px; width: 40px;}
+#btn_a {text-align: center;}
+
+@media screen and (max-width:1200px) {
+
+}
+
+@media screen and (max-width: 960px) {
+
+}
+
+@media screen and (max-width: 640px) {
+
+}

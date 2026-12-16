@@ -1,0 +1,85 @@
+/*Content CSS*/
+.main-carousel{height: 500px; padding:0; display:block}
+.main-carousel .li{height:500px; background-size:cover; background-position:center; position:relative}
+.cover2{position:absolute;top:0;left:0; width:100%;height:100%;background:url('../img/sub_visual_cover.png') repeat 50% 50%; opacity: 1; z-index:58}
+.main-carousel .jarallax { min-height: 500px;}
+/* .main-carousel .img01 { background-image:url('../img/main_banner_img01.jpg')}
+.main-carousel .img02 { background-image:url('../img/main_banner_img02.jpg')}
+.main-carousel .img03 { background-image:url('../img/main_banner_img03.jpg')} */
+.main-carousel .li .copy_area{width:100%;text-align:center;color:#fff;position:absolute;top:50%;-moz-transform:translateY(-50%);-ms-transform:translateY(-50%);-webkit-transform:translateY(-50%);transform:translateY(-50%);z-index:2}
+.main-carousel .li .copy_area h2{font-size:62px;font-weight:100; line-height:1.3; letter-spacing:1px; color:#fff; text-align:center}
+.main-carousel .li .copy_area h3{font-size:16px;font-weight:100;text-align:center;margin:15px 0 20px 0; color:#ddd}
+.main-carousel .li .copy_area h4{text-align:center; margin:50px auto 0 auto; color:#fff;-moz-transform:translateY(-50%);-ms-transform:translateY(-50%);-webkit-transform:translateY(-50%);transform:translateY(-50%);z-index:1}
+.main-carousel .li .copy_area h4 a{color:#fff;padding:18px 42px;display:block; text-align:center;width: 160px; margin: auto; background-color:#ff3414}
+.main-carousel .li .copy_area_movie{ width:100%; position:relative}
+.main-carousel .li .copy_area_movie h2{color:#fff; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-size:40px; line-height:2em; text-align:left; z-index:1;}
+.main-carousel .li .copy_area_movie h2:after { content: " ";display: block; margin:50px 0 0; width:40px; height: 3px; background-color:#fff; clear: both;}
+.main-carousel .li .copy_area_movie h3{color:#fff; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-size:35px; line-height:2em; text-align:left; margin:15px 0 40px 0; z-index:1;}
+.main-carousel .owl-dots{position:absolute;width:100%; text-align:center; margin:0 auto; bottom:135px;}
+.main-carousel .owl-dots .owl-dot{background:rgba(255, 255, 255, 0.5);width:30px;height:5px;display:inline-block;margin-left:10px}
+.main-carousel .owl-dots .owl-dot.active{background:rgba(255, 255, 255, 1)}
+.main-carousel .owl-nav{position:absolute;width:100%;bottom:50%}
+.main-carousel .owl-nav .owl-prev{width:40px;height:30px;position:absolute;left:50px; font-size:14px; color:#fff; border-top: 1px solid #fff; padding-top:5px; text-align:center; background-color:transparent; cursor:pointer}
+.main-carousel .owl-nav .owl-next{width:40px;height:30px;position:absolute;right:50px; font-size:14px; color:#fff; border-top: 1px solid #fff; padding-top:5px; text-align:center; background-color:transparent;  cursor:pointer}
+.scroll_down{width:88px; margin-left:-44px; position:absolute; bottom:0; left:50%; text-align:center; z-index:1;}
+.scroll_down span{color:#f5f5f5; font-size:14px; font-weight:600; line-height:100%; }
+.scroll_down .line{background:rgba(255,255,255,0.5); width:1px; height:63px; margin:10px auto 0 auto}
+
+
+
+/*페이져*/
+.main-carousel .owl-dots{position:absolute;width:100%; text-align:center; margin:0 auto; bottom:48px; display: none; }
+.main-carousel .owl-dots .owl-dot{background:#fff;width:19px; height: 19px; height:19px; border-radius: 50%; display:inline-block;margin-left:20px;transition: all 0.2s ease;}
+.main-carousel .owl-dots .owl-dot.active{background:#009f9f; width: 52px; border-radius: 50px;}
+.main-carousel .owl-dots .owl-dot:focus {outline: none; border: none;}
+
+/*컨트롤러*/
+.main-carousel .owl-nav{position:absolute;width:100%;bottom:47%; z-index: 2}
+.main-carousel .owl-nav .owl-prev{width:30px;height:57px;position:absolute;left:50px; text-align:center; cursor:pointer; background:url('../img/main_prev.png')no-repeat 50% 50%; opacity: 0.45; transition: all 0.3s;}
+.main-carousel .owl-nav .owl-next{width:30px;height:57px;position:absolute;right:50px; text-align:center; cursor:pointer; background:url('../img/main_next.png')no-repeat 50% 50%;opacity: 0.45; transition: all 0.3s;}
+.owl-nav button:focus {outline: none; border: none;}
+.owl-nav button:hover {opacity: 1!important;}
+
+/*메인타이포*/
+.main_typo_wrap {width: 100%; position: absolute; top: 140px; left:50%; transform:translateX(-50%); z-index: 2; color:#fff; text-align: center;}
+.main_typo h1 {font-size: 38px; font-family: 'Do Hyeon', sans-serif; color: #fff; letter-spacing: 1.5px; font-weight: 400;}
+.main_typo p {font-size:18px; font-weight: 400; line-height: 26px; margin: 15px 0 30px 0; font-family: 'NanumSquare', sans-serif;}
+.main_typo .main_btn {display: block; width:240px; height:55px; line-height: 55px; padding:0 30px; border:1px solid #fff; transition: all 0.2s ease;
+font-size:18px; font-weight: 400;  color:#fff; font-family: 'NanumSquare', sans-serif; margin: 0 auto;}
+.main_typo .main_btn span {float:right;}
+.main_typo .main_btn:hover {background: #feba03; border:1px solid #feba03;}
+
+/*마우스*/
+.main_scroll { width: 23px ;height: 46px; position: absolute; bottom: 0; left: 50%; margin-left: -11px; animation:ani 1s infinite; z-index: 55}
+@keyframes ani {
+                0%{bottom: 60px;}
+                10%{bottom: 58px;}
+                20%{bottom: 56px;}
+                30%{bottom: 54px;}
+                40%{bottom: 52px;}
+                50%{bottom: 50px;}
+                60%{bottom: 52px;}
+                70%{bottom: 54px;}
+                80%{bottom: 56px;}
+                90%{bottom: 58px;}
+            100% {bottom: 60px;}
+
+         }
+
+@media screen and (max-width:1200px) {
+
+}
+
+@media screen and (max-width: 960px) {
+    .main-carousel .li { background-position:1260px top;}
+    .main-carousel .li .copy_area h2 {font-size: 36px;}
+    .main-carousel .li .copy_area h3 {font-size: 15px;}
+    .main-carousel .owl-nav { display:none}
+}
+
+@media screen and (max-width: 640px) {
+    .main-carousel .li { background-position:1260px top;}
+    .main-carousel .li .copy_area h2 {font-size: 36px;}
+    .main-carousel .li .copy_area h3 {font-size: 15px;}
+    .main-carousel .owl-nav { display:none}
+}

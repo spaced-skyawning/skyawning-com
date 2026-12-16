@@ -1,0 +1,97 @@
+/*공통*/
+.sub_con_wrap {width: 100%;}
+.sub_con_gray {background: #f7f7f7;}
+.con_gray {width:100%; padding:50px 0; background: #f7f7f7;}
+.sub_con {width: 100%; margin: 0 auto; padding: 50px 15px;}
+
+.sub_con_wrap:nth-child(1) > .sub_con:nth-child(1) {padding-top:0;}
+.sub_con:nth-child(1) {padding-top:0;}
+
+.s_title_line {width: 50px; height: 5px; background: #feba03; margin-bottom: 20px; display: inline-block;}
+.sub_h1 {font-size: 36px;font-weight: 700; font-family: 'NanumSquare', sans-serif !important; color:#000}
+.sub_h1 span { color:#feba03;}
+.sub_p {font-size: 14px;font-weight: 300; color:#000; line-height: 26px; word-break: keep-all;}
+.sub_p b{font-weight: 500; color:#333;}
+.text-center {text-align:center}
+
+.sub_title h1 { font-weight: 900; font-size: 18px; color: #feba03; letter-spacing: 2px;font-family: 'NanumSquare', sans-serif !important; margin: 15px 0 7px 0;}
+.sub_title h1 span {color: #ccc;}
+.sub_title h2 {font-size: 30px; font-weight: 400; color:#333;  font-family: 'Do Hyeon', sans-serif;  	 letter-spacing: 1px; text-transform: uppercase;}
+.sub_title h3 { font-weight: 900; font-size: 18px; color: #feba03; letter-spacing: 4px; font-family: 'NanumSquare', sans-serif !important; margin-bottom: 0px; text-transform: uppercase;}
+.sub_title h3 span {color: #ccc; }
+
+.sub_title > span {display: block; width:3px; height: 25px; background: #feba03; transform: rotate(35deg); margin:0 auto 5px; position: relative; overflow: hidden;}
+
+.bor {border:1px solid #eee;}
+.c_line {width: 40px; height: 1px; background: #000; display: inline-block;}
+.c_line2 {width: 50px; height: 5px; background: #1a5cca; margin-bottom: 20px; display: inline-block;}
+
+/* .c_title h2 {font-size: 14px; font-weight: 500; font-family: 'Raleway', sans-serif; text-transform: uppercase; color:#aaa; margin-top: 10px; letter-spacing: 3px; }
+.c_title h2 span {color:#416eef}
+.c_title h1 {font-size: 36px;font-weight: 700; font-family: 'NanumSquare', sans-serif !important; color:#000} */
+
+/*Content CSS*/
+.product3 .c_title {text-align: center; margin-bottom: 30px;}
+.pd3_c1 .c_title {padding-bottom: 15px; border-bottom: 1px solid #eee;}
+.pd3_c1_article {}
+.pd3_c1_img {width: 100%; margin-bottom: 30px;}
+.pd3_c1_img img {width: 100%;}
+.pd3_c1_txt {width: 100%; text-align: center;}
+.pd3_c1_txt ul {width: 100%;}
+.pd3_c1_txt ul li {font-size: 16px; font-weight: 400; color:#333; margin-bottom: 5px; width :100%;background: url('../img/s_blet.png')no-repeat 0 2px; padding-left: 20px; text-align: left;}
+.pd3_logo_img {margin-top: 30px; border: 10px solid #f7f7f7; text-align: center; padding: 30px;}
+.pd3_logo_img img {max-width: 100%;}
+.pd3_logo_img2 {width: 70%; text-align: center; margin: 20px auto 0 auto;}
+.pd3_logo_img2 img {max-width: 100%;}
+
+.pd3_c2 {margin-top: 50px;}
+.pd3_c2_article {width:100%;}
+.pd3_c2_box {width: 100%;}
+.pd3_c2_box h1 {font-size: 16px; color:#000; font-weight: 700; margin-bottom: 10px; background: #f0f0f0; text-align: center; padding: 10px 0; margin-bottom: 15px;}
+.pd3_c2_box ul {display: flex; flex-direction: row; justify-content: space-between; flex-wrap: wrap;}
+.pd3_c2_box ul li {width: 49%; margin-bottom: 15px; margin-right: 2%}
+.pd3_c2_box ul li:nth-child(2n) {margin-right: 0}
+.pd3_c2_box ul li div{ width: 100%; height: 70px; background: #fffffc; border: 1px solid #ddd; text-align: right; padding: 10px 15px; }
+.pd3_c2_box ul li p { font-weight: 300; font-size: 14px; margin-top: 10px; text-align: center;}
+
+.pd3_c2_box:nth-child(1) ul li:nth-child(2) div {background: #ffefcb; border: 1px solid #ffefcb;}
+.pd3_c2_box:nth-child(1) ul li:nth-child(3) div {background: #caa88c; border: 1px solid #caa88c}
+.pd3_c2_box:nth-child(1) ul li:nth-child(4) div {background: #c6ccca; border: 1px solid #c6ccca}
+/* .pd3_c2_box:nth-child(1) ul li:nth-child(5) div {background: #e1c190;  border: 1px solid #e1c190} */
+.pd3_c2_box:nth-child(1) ul li:nth-child(5) div {background: #6a584a; color:#fff; border: 1px solid #6a584a}
+.pd3_c2_box:nth-child(1) ul li:nth-child(6) div {background: #989da1; color:#fff; border: 1px solid #989da1}
+.pd3_c2_box:nth-child(1) ul li:nth-child(7) div {background: #3c3f46; color:#fff; border: 1px solid #3c3f46}
+.pd3_c2_box:nth-child(1) ul li:nth-child(8) div {background: #231f20; color:#fff; border: 1px solid #231f20}
+.pd3_c2_box:nth-child(1) ul li:nth-child(9) div {background: #172b50; color:#fff; border: 1px solid #172b50}
+.pd3_c2_box:nth-child(1) ul li:nth-child(10) div {background: #04483b; color:#fff; border: 1px solid #04483b}
+.pd3_c2_box:nth-child(1) ul li:nth-child(11) div {background: #63212d; color:#fff; border: 1px solid #63212d}
+.pd3_c2_box:nth-child(2) ul li:nth-child(1) div {background: #fefefc; }
+.pd3_c2_box:nth-child(2) ul li:nth-child(2) div {background: #ffefcb; border: 1px solid #ffefcb}
+.pd3_c2_box:nth-child(2) ul li:nth-child(3) div {background: #c5cbc9; border: 1px solid #c5cbc9}
+
+.pd3_table table {width: 100%; border-collapse: collapse; background: #fff;}
+.pd3_table table thead th { background: #333; text-align: center; color:#fff; padding: 15px 10px; font-size: 16px; font-weight: 400; letter-spacing: -0.3px; font-family: 'Montserrat', 'Noto Sans KR', sans-serif;border: 1px solid rgba(255,255,255,0.2)}
+.pd3_table table thead td { background: #ccc; text-align: center; color:#000; padding: 15px 10px; font-size: 16px; font-weight: 400; letter-spacing: -0.3px; font-family: 'Montserrat', 'Noto Sans KR', sans-serif;border: 1px solid rgba(255,255,255,0.2)}
+.pd3_table table tbody th, .pd3_table table tbody td {border: 1px solid #ddd; padding: 20px 10px; font-size: 14px; font-weight: 300;  font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.5px; vertical-align: middle;}
+.pd3_table table tbody th {text-align: center; font-weight: 400; font-size: 16px; color: #333; line-height: 30px; background: #f7f7f7;}
+.pd3_table table tbody td {font-size: 14px; font-weight: 300; color:#666; line-height: 26px; text-align: center;}
+.pd3_table table tbody td span {color:#e06900}
+.gray_bg {background: #eee;}
+.pd3_table tr td:last-child {text-align: center; }
+.pd3_table table tbody td img {width: 50%}
+
+@media screen and (max-width: 600px) {
+
+}
+
+@media screen and (max-width: 640px) {
+
+}
+
+@media screen and (max-width: 960px) {
+
+}
+
+@media screen and (max-width:1200px) {
+
+}
