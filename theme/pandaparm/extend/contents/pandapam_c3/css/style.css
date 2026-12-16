@@ -1,0 +1,65 @@
+/*Content CSS*/
+.c3_wrap {width: 100%; height: 550px;display: flex; flex-direction: row;top: 0; background: #f7f7f7}
+.c3_contact_wrap {width: 50%; background: #06254e; margin-top: 100px; display: flex; flex-direction: row; justify-content: flex-end; padding-top: 50px;}
+.c3_slider_wrap { width: 50%; position: relative;}
+.c3_head h1 {font-size:48px; font-weight: 400; color:#fff; letter-spacing: -.5px; font-family: 'NanumSquare', sans-serif;}
+.c3_head h2 {font-size:18px; font-weight: 400; color:#feba03; margin-bottom:10px; font-family: 'Do Hyeon', sans-serif;}
+.c3_contact {width: 640px; padding-right: 80px;}
+
+.c3_contact_txt ul {width: 100%; margin-top: 30px; display: flex; flex-direction: row;}
+.c3_contact_txt ul li {width: 33.34%; border: 1px solid rgba(255,255,255,0.2); padding: 30px 20px; margin-left: -1px; text-align: center;border-top: 2px solid #feba03}
+.c3_contact_txt ul li:nth-child(2) {border-top: 1px solid rgba(255,255,255,0.2); ;border-bottom: 2px solid #feba03}
+
+.c3_contact_icon {color:#feba03; margin-bottom: 5px;}
+.c3_contact_txt ul li h2 {font-size: 16px;font-family: 'Raleway', sans-serif; margin: 10px 0 5px 0; color:#fff;}
+.c3_contact_txt ul li p {font-size: 14px; color:rgba(255,255,255,0.7); line-height: 22px; word-break: keep-all;}
+
+.c3-carousel {width: 100%; height: 550px;}
+.c3-carousel .item {width: 100%; height: 550px;}
+.c3_img1 { background:url('../img/c3_img1.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img2 { background:url('../img/c3_img2.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img3 { background:url('../img/c3_img3.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img4 { background:url('../img/c3_img4.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img5 { background:url('../img/c3_img5.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img6 { background:url('../img/c3_img6.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img7 { background:url('../img/c3_img7.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img8 { background:url('../img/c3_img8.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img9 { background:url('../img/c3_img9.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img10 { background:url('../img/c3_img10.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img11 { background:url('../img/c3_img11.jpg') no-repeat 50% 50%; background-size: cover;}
+.c3_img12 { background:url('../img/c3_img12.jpg') no-repeat 50% 50%; background-size: cover;}
+
+/*페이져*/
+.c3-carousel .owl-dots{position:absolute;width:100%; text-align:center; margin:0 auto; bottom:48px; display: none; }
+.c3-carousel .owl-dots .owl-dot{background:#fff;width:19px; height: 19px; height:19px; border-radius: 50%; display:inline-block;margin-left:20px;transition: all 0.2s ease;}
+.c3-carousel .owl-dots .owl-dot.active{background:#009f9f; width: 52px; border-radius: 50px;}
+.c3-carousel .owl-dots .owl-dot:focus {outline: none; border: none;}
+
+/*컨트롤러*/
+.c3-carousel .owl-nav{position:absolute;width:140px;bottom:0; left: -70px; z-index: 3; display: flex; flex-direction: row;}
+.c3-carousel .owl-nav .owl-prev{width:70px;height:70px; line-height: 70px; font-size:14px; color:#fff; text-align:center; background-color:rgba(0,0,0,0.7); cursor:pointer; transition: all 0.2s;}
+.c3-carousel .owl-nav .owl-next{width:70px;height:70px; line-height: 70px; font-size:14px; color:#fff; text-align:center; background-color:rgba(0,0,0,0.7);  cursor:pointer;  transition: all 0.2s;}
+.owl-nav button:focus {outline: none; border: none;}
+.c3-carousel .owl-nav .owl-next:hover { background: #feba03;}
+.c3-carousel .owl-nav .owl-prev:hover { background:#feba03;}
+
+/* Dots (pager )*/
+
+
+/* slick prev next */
+
+
+@media screen and (max-width:1300px) {
+
+}
+
+@media screen and (max-width:1200px) {
+
+}
+
+@media screen and (max-width: 960px) {
+}
+
+@media screen and (max-width:640px) {
+
+}

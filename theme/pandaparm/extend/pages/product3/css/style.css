@@ -1,0 +1,55 @@
+/*공통*/
+.sub_con_wrap {width:100%; margin-bottom:100px;}
+.sub_con {width:1280px; margin:0 auto; padding-bottom:50px;}
+.sub_p {font-size:16px; color:#666; font-weight: 300; letter-spacing: -.5px; line-height: 30px; word-break: keep-all;}
+.sub_p b{font-weight: 500; color:#333;}
+.text-center {text-align:center}
+.con_gray {width:100%; padding:50px 0; background: #f7f7f7;}
+.sub_title h1 { font-weight: 900; font-size: 23px; color: #feba03; letter-spacing: 4px;font-family: 'NanumSquare', sans-serif !important; margin-bottom: 10px;}
+.sub_title h1 span {color: #ccc;}
+.sub_title h2 {font-size:38px; font-weight: 300; color:#333; font-family: 'Do Hyeon', sans-serif;	 letter-spacing: 1px;}
+.sub_title > span {display: block; width:3px; height:35px; background: #feba03; transform: rotate(35deg); margin:0 auto 10px; position: relative; overflow: hidden;}
+.bor {border:1px solid #eee;}
+/* .sub_title > span span {display: block; width:100%; height:50%; position: absolute; bottom:0; left:0; background: #feba03;} */
+
+/*Content CSS*/
+.product3 .c_title {text-align: center;}
+.pd3_c1_aritcle {width: 100%; background: #fff; border: 1px solid #ddd; text-align: center; padding: 50px 0; position: relative; margin-top: 30px; border-top: 8px solid #ccc;}
+.pd3_c1_txt {width: 300px; position: absolute; bottom: -1px; right: -1px;}
+.pd3_c1_txt table {border-collapse: collapse; width: 100%;}
+.pd3_c1_txt table th, .pd3_c1_txt table td {border: 1px solid #ddd; padding: 10px; font-size: 14px; color:#333}
+.pd3_c1_txt table th {background: #f7f7f7;}
+.pd3_c1_txt p {text-align: left; margin-bottom: 10px; font-size: 15px;}
+
+.pd3_c2_article {margin-top: 30px;}
+.pd3_table table {width: 100%; border-collapse: collapse; background: #fff;}
+.pd3_table table thead th { background: #333; text-align: center; color:#fff; padding: 15px 15px; font-size: 18px; font-weight: 400; letter-spacing: -0.3px; font-family: 'Montserrat', 'Noto Sans KR', sans-serif;border: 1px solid rgba(255,255,255,0.2)}
+.pd3_table table tbody th, .pd3_table table tbody td {border: 1px solid #ddd; padding: 20px 15px; font-size: 16px; font-weight: 300;  font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.5px; vertical-align: middle;}
+.pd3_table table tbody th {text-align: center; font-weight: 400; font-size: 18px; color: #fff; line-height: 30px; background: #666;}
+.pd3_table table tbody td {font-size: 15px; font-weight: 300; color:#666; line-height: 26px; text-align: center;}
+.pd3_table table tbody td span {color:#e06900; }
+.gray_bg {background: #eee;}
+.pd3_table tr td:last-child { }
+.pd3_table table tbody td img {width: 50%}
+
+.pd3_c3_article {margin-top: 50px}
+.pd3_c3_article ul {display: flex; justify-content: space-between; flex-direction: row;}
+.pd3_c3_article ul li {overflow: hidden; width: 410px;}
+.pd3_c3_article ul li img {width: 100%; transition: all 0.3s; transform: scale(1)}
+.pd3_c3_article ul li:hover img {transform: scale(1.1);}
+
+@media screen and (max-width: 600px) {
+
+}
+
+@media screen and (max-width: 640px) {
+
+}
+
+@media screen and (max-width: 960px) {
+
+}
+
+@media screen and (max-width:1200px) {
+
+}

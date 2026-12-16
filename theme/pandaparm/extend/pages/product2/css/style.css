@@ -1,0 +1,76 @@
+/*Content CSS*/
+/*공통*/
+.sub_con_wrap {width:100%; margin-bottom:100px; }
+.sub_con {width:1280px; margin:0 auto; text-align: center; padding:80px 0 80px 0; border-bottom:1px solid #eee;}
+.sub_p {font-size:16px; color:#666; font-weight: 300; letter-spacing: -.5px; line-height: 30px; word-break: keep-all;}
+.sub_p b{font-weight: 500; color:#333;}
+.text-center {text-align:center}
+.border_bottom {}
+/* .con_gray {width:100%; padding:0; background: #f7f7f7;} */
+.sub_title h2 {font-size:40px; font-weight: 400; color:#333;  font-family: 'Do Hyeon', sans-serif;  	 letter-spacing: 1px; text-transform: uppercase;}
+.sub_title h3 {    font-weight: 900; font-size: 23px; color: #feba03; letter-spacing: 4px; font-family: 'NanumSquare', sans-serif !important; margin-bottom: 0px; text-transform: uppercase;}
+.sub_title h3 span {color: #ccc; }
+.sub_title > span {display: block; width:3px; height:35px; background: #feba03; transform: rotate(35deg); margin:0 auto 10px; position: relative; overflow: hidden;}
+.bor {border:1px solid #eee;}
+/* .sub_title > span span {display: block; width:100%; height:50%; position: absolute; bottom:0; left:0; background: #feba03;} */
+
+/* con 시작 */
+.prod_table {width:100%; }
+.prod1_article {margin-top:20px;}
+.prod_table th, .prod_table td {padding:18px; border:1px solid #ddd;}
+.prod_table th {font-size:16px; font-weight: 500; color:#333; letter-spacing: -.5px; background: #333; color:#fff; border:1px solid rgba(255,255,255,.2);}
+.prod_table td {font-size:15px; font-weight: 300; color:#666; letter-spacing: -.5px; text-align: left ; padding-left:30px;}
+.prod_table td b{font-weight: 500; color:#333;}
+.prod_table td span {padding-left:20px; font-weight: 400; color:#aaa;}
+
+/* pro2_sec1 */
+.pro2_sec1_wrap {text-align: left; margin:50px 0; }
+.pro2_sec1 {display: flex; padding-left:70px;}
+.pro2_sec1 h2 {border-radius: 30px; min-width: 220px; height:50px; line-height: 50px; text-align: center; font-family: 'Do Hyeon', sans-serif; font-size:20px; font-weight: 400;
+color:#605786; border:2px solid #605786; box-shadow: 0 7px 8px 3px rgba(97,88,131,0.2);}
+.sec1_con {margin-left:80px; padding-top:3px; }
+.sec1_con h3 {text-transform: uppercase; font-weight: 400;  font-family: 'NanumSquare', sans-serif ; font-size:40px; color:#605786; letter-spacing: -1px;}
+.sec1_con h3 b {font-weight: 800;}
+.sec1_con p {font-size:18px; line-height: 30px; font-weight: 300; color:#333; margin-top:20px;}
+.sec1_con p b { font-weight: 500; color:#333;}
+.pro2_sec1:nth-child(2) {margin-top:60px;}
+.pro2_sec1:nth-child(2) h3 {color:#566a85;}
+.pro2_sec1:nth-child(2) h2 {color:#566a85; border:2px solid #566a85;}
+
+/* pro2_sec2_wrap */
+.pro2_sec2_wrap {}
+.pro2_sec2 {display: flex; flex-wrap: wrap; text-align: left; margin-top:40px; justify-content: center;}
+.pro2_sec2 li {min-width:35%; margin-bottom:30px; padding:40px 30px; background: #fff; border:1px solid #eee; transition: border .3s ease; }
+.pro2_sec2 li:hover {border:1px solid #08397c; }
+.pro2_sec2 li:nth-child(even) {margin-left:30px;}
+.pro2_sec2 li:nth-child(2) h2 b, .pro2_sec2 li:nth-child(3) h2 b, .pro2_sec2 li:nth-child(6) h2 b{background: #08397c; color:#fff;}
+.sec2_head h2 {font-size:24px; font-weight: 600; color:#333; font-family: 'NanumSquare', sans-serif ;}
+.sec2_head h2 span {color:#aaa; padding-left:15px;}
+.sec2_head h2 b {display: inline-block; padding:1px 12px; border:2px solid #08397c; color:#08397c; font-size:24px; font-weight: 400;  background: #fff;
+    font-family: 'Do Hyeon', sans-serif; border-radius: 4px; margin-right:15px;}
+.sec2_con p {font-size:16px; font-weight: 300; color:#666; letter-spacing: -.5px; padding:10px 0 0 50px;}
+
+.pro2_sec3 {display: flex; justify-content: center;  margin:70px 0 50px 0;}
+.pro2_sec3 li {position: relative; width: 260px; height: 260px; border-radius: 100%; background: #fff; border: 1px solid #eee; padding: 15px; margin-right: 100px;}
+.pro2_sec3 li:last-child {margin-right:0;  background: #f7f7f7; border:1px solid #ddd;}
+.pro2_sec3 li:last-child > div {border:5px solid #333;}
+.pro2_sec3 li > div { border-radius: 100%;width: 100%; height: 100%; border: 5px solid #eee; text-align: center; display: flex; align-items: center; flex-direction: column;
+justify-content: center; background: #fff;}
+.pro2_sec3 li > i {font-size:42px; color:#ddd; position: absolute; right:-60px; top:45%;}
+.pro2_sec3 li h2 {font-size:20px;  font-weight: 400; font-family: 'NanumSquare', sans-serif ; margin-top:18px;}
+
+@media screen and (max-width: 600px) {
+
+}
+
+@media screen and (max-width: 640px) {
+
+}
+
+@media screen and (max-width: 960px) {
+
+}
+
+@media screen and (max-width:1200px) {
+
+}

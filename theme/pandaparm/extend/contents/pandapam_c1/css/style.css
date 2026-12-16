@@ -1,0 +1,29 @@
+/*Content CSS*/
+
+.contents1 {width: 1280px; min-height: 400px; margin: 0 auto;  position: relative; text-align: left; display: flex; background: #fff; padding-top:100px;}
+
+.c1_head {position: relative ; width:480px ; height:100%;}
+.c1_head h1 {font-family: 'Do Hyeon', sans-serif; font-size:58px; font-weight: 400; color:#feba03; line-height: 80px;}
+.c1_head h1 span {color:#0a346c;}
+.c1_line {display: block; position: absolute; right:0; top:-20px; width:4px; height:240px; background: #feba03;}
+.c1_line > span {position: absolute; display: block; top:0; left:0; width:100%; height:50%; background: #0a346c}
+
+.c1_con {padding-left:90px; width:900px;}
+.c1_con h2 {font-size:24px; font-weight: 400; color:#000; line-height: 36px; font-family: 'NanumSquare', sans-serif; margin-bottom:24px; word-break: keep-all;}
+.c1_con p {font-size:16px; font-weight: 300; letter-spacing: -.5px; line-height: 26px; color:#666;}
+
+.c1_con > a {float:right;  margin-top:25px;  width:240px; height:52px; text-align:right; background:url('../img/c1_arrow.png') no-repeat  100% 50%;
+font-size:18px; font-weight: 400; font-family: 'NanumSquare', sans-serif; color:#feba03;   display: block;  transition: all 0.3s ease;
+line-height: 52px; padding-right:75px; padding-left:20px;}
+.c1_con > a:hover  {margin-right:-45px; background:url('../img/c1_arrow_hv.png') no-repeat  100% 50%; color:#0a346c;}
+@media screen and (max-width:1200px) {
+
+}
+
+@media screen and (max-width: 960px) {
+
+}
+
+@media screen and (max-width: 640px) {
+
+}

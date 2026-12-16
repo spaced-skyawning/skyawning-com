@@ -1,0 +1,30 @@
+/*Content CSS*/
+/*공통*/
+.sub_con_wrap {width:100%; margin-bottom:100px;}
+.sub_con {width:1280px; margin:0 auto;}
+.sub_p {font-size:16px; color:#666; font-weight: 300; letter-spacing: -.5px; line-height: 30px; word-break: keep-all;}
+
+/* greeting*/
+.gre_img {width:100%; position: relative;  height:400px;  background:url('../img/gre_img.jpg');}
+.gre_img > div {width:700px; height:150px; line-height: 150px; position: absolute; background: rgba(0,0,0,.7); text-align:center; top:120px; left:-55px;}
+.gre_img > div h1 {font-size:42px; font-weight: 400; color:#fff; font-family: 'Do Hyeon', sans-serif;}
+
+.gre_txt {text-align:center; margin-top:80px;}
+.gre_txt h2 {font-size:36px; font-weight: 400; color:#000;  font-family: 'NanumSquare', sans-serif;}
+.gre_txt h2 span {color:#feba03;}
+.gre_txt h3 {font-size:26px; font-weight: 300; color:#000; font-family: 'NanumSquare', sans-serif; margin-bottom:15px;}
+.gre_txt p {margin:50px 0;}
+.gre_txt > span {display: block; font-size:18px; font-weight: 400; color:#000;}
+
+
+@media screen and (max-width:1200px) {
+
+}
+
+@media screen and (max-width: 960px) {
+
+}
+
+@media screen and (max-width: 640px) {
+
+}
