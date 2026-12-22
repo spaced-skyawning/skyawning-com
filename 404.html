@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스카이어닝 스페이스D</title>
+<script>
+// 예전 홈페이지(그누보드) 주소로 들어온 손님을 새 주소로 보냄 (광고 하위링크·검색 결과·옛 즐겨찾기)
+(function(){
+  var p=location.pathname, q=new URLSearchParams(location.search);
+  var mob=/^\/m(\/|$)/.test(p)||/Mobi|Android|iPhone/i.test(navigator.userAgent);
+  var pre=mob?'/m':'';
+  var to='/';
+  var pages=['greetings','product1','product2','product3','product4','business1'];
+  var t=q.get('bo_table'), w=q.get('wr_id'), pid=q.get('p_id');
+  if(/page\.php$/.test(p) && pages.indexOf(pid)>=0) to=pre+'/page/'+pid+'.html';
+  else if(/\/bbs\/(board|write)\.php$/.test(p) && t==='qa') to=pre+'/page/contact.html';
+  else if(/\/bbs\/board\.php$/.test(p) && /^case[123]$/.test(t)) to=pre+'/bbs/'+t+'/'+(w&&/^\d+$/.test(w)?w+'.html':'index.html');
+  else if(/contact|qa|estimate/i.test(p)) to=pre+'/page/contact.html';
+  else if(mob) to='/m/';
+  location.replace(to);
+})();
+</script></head>
+<body style="font-family:sans-serif;text-align:center;padding:60px 20px">
+<p>페이지를 옮기는 중입니다…</p>
+<p><a href="/">스카이어닝 스페이스D 첫 화면</a> · <a href="/page/contact.html">견적문의</a> · <a href="tel:16683034">☎ 1668-3034</a></p>
+</body></html>
