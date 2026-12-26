@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://xn--vj1b521ahjcg6b85o.com/sitemap.xml
+
+#DaumWebMasterTool:c227c7aec5d7ed84c43b5f009df9e9c3632fa3925e90a529b7acb1abf84d36d3:dh67FadfobRs5bb1vxGG+A==
