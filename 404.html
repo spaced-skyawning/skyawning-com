@@ -16,7 +16,10 @@
   else if(/\/bbs\/board\.php$/.test(p) && /^case[123]$/.test(t)) to=pre+'/bbs/'+t+'/'+(w&&/^\d+$/.test(w)?w+'.html':'index.html');
   else if(/contact|qa|estimate/i.test(p)) to=pre+'/page/contact.html';
   else if(mob) to='/m/';
-  location.replace(to);
+  // 광고 검색어 표시(n_query 등)와 온 곳을 잃지 않게 넘겨줌
+  var keep=new URLSearchParams();q.forEach(function(v,k){if(/^(n_|NaPm$|utm_)/.test(k))keep.append(k,v)});
+  try{sessionStorage.setItem("sd_ref",document.referrer)}catch(e){}
+  location.replace(to+(keep.toString()?"?"+keep:""));
 })();
 </script><style id="smtg-pos">#smtg_logo_div{left:1px!important;right:auto!important;top:auto!important;bottom:1px!important;transform:scale(.7);transform-origin:left bottom}</style></head>
 <body style="font-family:sans-serif;text-align:center;padding:60px 20px">
@@ -24,4 +27,5 @@
 <p><a href="/">스카이어닝 스페이스D 첫 화면</a> · <a href="/page/contact.html">견적문의</a> · <a href="tel:16683034">☎ 1668-3034</a></p>
 <script src="//wcs.naver.net/wcslog.js"></script>
 <script src="/js/naver-conv.js"></script>
+<script src="/js/visit-word.js" defer></script>
 </body></html>
